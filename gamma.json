@@ -1,0 +1,16 @@
+{
+  "$schema": "./gamma.schema.json",
+  "id": "timothy988.study-dashboard",
+  "name": "Study Dashboard",
+  "description": "Read-only view of folders and labels: latest study activity, highlights and notes, page coverage, existing diagrams, and lightweight SM-2 review. No AI calls and no block writes.",
+  "version": "1.2.0",
+  "apiVersion": "^2.1.0",
+  "icon": "book",
+  "views": [
+    {
+      "id": "dashboard",
+      "title": "Study Dashboard",
+      "location": "tab"
+    }
+  ]
+}
